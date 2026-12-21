@@ -5,15 +5,7 @@
 <br />
 
 <div align="center">
-  <a href="https://synchronizer.com.br" target="_blank">
-    <img src="https://img.shields.io/badge/WEBSITE-SYNCHRONIZER.COM.BR-0E131A?style=for-the-badge&logo=vercel&logoColor=2EE59D&labelColor=090B0E" alt="Synchronizer Website" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/MARK01DEV?tab=repositories" target="_blank">
-    <img src="https://img.shields.io/badge/GITHUB-@MARK01DEV-0E131A?style=for-the-badge&logo=github&logoColor=2EE59D&labelColor=090B0E" alt="GitHub Profile" />
-  </a>
-  &nbsp;
-  <img src="https://img.shields.io/badge/LOCATION-BRAZIL-0E131A?style=for-the-badge&logo=googlemaps&logoColor=2EE59D&labelColor=090B0E" alt="Brazil" />
+  <a href="https://synchronizer.com.br" target="_blank"><img src="https://img.shields.io/badge/WEBSITE-SYNCHRONIZER.COM.BR-0E131A?style=for-the-badge&logo=vercel&logoColor=2EE59D&labelColor=090B0E" alt="Synchronizer Website" /></a>&nbsp;&nbsp;<a href="https://github.com/MARK01DEV?tab=repositories" target="_blank"><img src="https://img.shields.io/badge/GITHUB-@MARK01DEV-0E131A?style=for-the-badge&logo=github&logoColor=2EE59D&labelColor=090B0E" alt="GitHub Profile" /></a>&nbsp;&nbsp;<img src="https://img.shields.io/badge/LOCATION-BRAZIL-0E131A?style=for-the-badge&logo=googlemaps&logoColor=2EE59D&labelColor=090B0E" alt="Brazil" />
 </div>
 
 <br />
@@ -37,9 +29,7 @@ I lead engineering at **[Synchronizer](https://synchronizer.com.br)** and build 
 ### Selected Systems & Products
 
 <div align="center">
-  <a href="https://synchronizer.com.br" target="_blank">
-    <img src="./assets/systems.svg" width="100%" alt="Selected Engineering Systems — i Connect, Synchronizer, Media & SaaS Suite" />
-  </a>
+  <a href="https://synchronizer.com.br" target="_blank"><img src="./assets/systems.svg" width="100%" alt="Selected Engineering Systems — i Connect, Synchronizer, Media & SaaS Suite" /></a>
 </div>
 
 <br />
